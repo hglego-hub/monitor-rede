@@ -1,0 +1,18 @@
+=== Relatório de Disponibilidade (13/12/2026 16:37:28) ===
+[OFFLINE (ALERTA)] Gateway / Roteador Principal (192.168.1.1)
+[OFFLINE (ALERTA)] DNS Google (Teste Internet) (8.8.8.8)
+[OFFLINE (ALERTA)] DNS Cloudflare (Backup) (1.1.1.1)
+[OFFLINE (ALERTA)] Câmera IP Entrada (Exemplo) (192.168.1.150)
+---------------------------------------------
+=== Relatório de Disponibilidade (13/12/2026 16:40:22) ===
+[ONLINE ] Gateway / Roteador Principal (192.168.15.1)
+[ONLINE ] DNS Google (Teste Internet) (8.8.8.8)
+[ONLINE ] DNS Cloudflare (Backup) (1.1.1.1)
+[OFFLINE (ALERTA)] Câmera IP Entrada (Exemplo) (192.168.1.5150)
+---------------------------------------------
+=== Relatório de Disponibilidade (13/12/2026 16:41:03) ===
+[ONLINE ] Gateway / Roteador Principal (192.168.15.1)
+[ONLINE ] DNS Google (Teste Internet) (8.8.8.8)
+[ONLINE ] DNS Cloudflare (Backup) (1.1.1.1)
+[OFFLINE (ALERTA)] Câmera IP Entrada (Exemplo) (192.168.1.5150)
+---------------------------------------------
